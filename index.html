@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class= "container">
+        <section class="form-section">
+            <h2>Product Information</h2>
+                <form id= "productForm">
+                    <div class="input-group"> 
+                        <label>Product Name</label>
+                        <br>
+                        <input type="text" id="productName" placeholder="Enter Product Name" required>
+                    </div> <br>
+                    <div class="input-group"> 
+                        <label>Stock Status</label> <br>
+                        <Select id="stockStatus" required>
+                            <option value="In Stock"> In Stock</option>
+                            <option value="Out Stock"> Out of Stock</option>
+                        </Select>
+                    </div> <br>
+                    <div class="input-group"> 
+                        <label>Price</label> <br>
+                        <input type="number" id="price" placeholder="Enter Price" required>
+                    </div> <br>
+                    <div class="input-group"> 
+                        <label>Description</label> <br>
+                        <textarea name="Description" id="description" cols="50" rows="5" placeholder="Enter description" required></textarea>
+                    </div> <br>
+                    <div class="input-group"> 
+                        <label>Quantity</label> <br>
+                        <input type="number" id="quantity" placeholder="Enter Quantity" required>
+                    </div> <br>
+                    <div class="input-group"> 
+                        <label>Color</label>
+                        <br>
+                        <input type="text" id="color" placeholder="Enter Color" required>
+                    </div> <br>
+                    <div class="input-group"> 
+                        <label>Material</label><br>
+                        <input type="text" id="material" placeholder="Enter Material" required>
+                    </div> <br>
+                    <div class="input-group"> 
+                        <label>Brand</label><br>
+                        <input type="text" id="brand" placeholder="Enter Brand" required>
+                    </div> <br>
+                    <button type="submit">Save</button>
+            </form>
+            </section>
+            <section class="listSection">
+                <h2>Product List</h2>
+                <ul id="productDisplay"></ul>
+            </section>
+    </div>
+    <script src="storage.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
